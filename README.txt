@@ -1,5 +1,5 @@
 FIELDHAND  /  FFXIV GATHERING PROTOTYPE
-Miner and Botanist  |  Windows 10 or 11  |  Private-server client
+Miner and Botanist  |  Windows 10 or 11  |  
 
 Press F9 to stop. Esc and switching away from the game also stop a live run.
 Stay at the computer. A timed path can drift, and nearby targeting can select
